@@ -1,0 +1,82 @@
+ECHO RIDGE  /  NMAP FIELD STATION
+Operator's walkthrough
+
+A weather station's forecast page has disappeared. You have been asked to
+check which devices and services answered and leave the support team a note.
+Everything on the screen comes from fictional station records. You can open
+this lab in your browser without installing Nmap or starting a virtual machine.
+
+FIRST DISPATCH
+1. Open index.html, or use the link from your instructor.
+2. Choose Open the first dispatch. On later visits, choose Resume my dispatch.
+3. Read the paragraph below Meet the ridge. In this exercise, a host means
+   a network device. An IP address identifies where to send a message.
+4. Watch the Signal theatre. Previous frame and Next frame let you examine
+   one part at a time. Pause replay holds the illustration. The top-bar
+   Pause motion setting applies throughout the lab.
+5. In Station records, read Work order. Click Asset register to open it.
+   Look for the device whose job is to serve the weather website.
+6. Click the matching answer. Click Check answer. The explanation tells you
+   which part of the evidence supports that choice.
+7. Click Next question. For the IP question, enter the address from the same
+   asset row, including the dots. Check again. You can retry as often as needed.
+8. Finish the remaining questions, then click Open scan console.
+
+HOW TO USE THE SCAN CONSOLE
+1. Read the Work order. The smaller line gives the observer, snapshot and
+   method. Observer means the desk making the check. Snapshot means the
+   supplied records for that moment in the story.
+2. Choose the named host and method. Discovery checks whether a host was
+   visible. Its port selector is disabled because the ticket has no ports.
+3. For a port check, select the requested port list. Set Observer and Snapshot.
+4. Click Run local simulation. The dark panel shows the command preview and
+   results for your choices. You can try a different combination. “Unrecorded”
+   means there is no sample for that combination in this case.
+5. Read the short question beneath the panel. Type the value you find in the
+   result, then click Check answer. If a setting is off, the feedback names it.
+   The hint lists the settings in screen order.
+6. If you change a setting, run again. The previous output belonged to your
+   previous choices. Click Open next dispatch once the ticket is filed.
+
+PACKET BENCH
+Open Packet bench in the top bar whenever a port state feels abstract.
+Choose Staff desk and jack 443. Click Send pulse and follow the journey.
+Keep jack 443 but choose Guest desk, then send again. Read the two entries
+in the history side by side. Try Staff desk on port 22 and compare the reset
+with the accepting reply on 443. Close returns to the same question.
+
+OTHER QUESTION TYPES
+Choose one: Click an answer and check it. You can change your selection.
+Choose two: Click both answers. Click a selected answer to remove it.
+Put in order: Click each tile in the requested sequence. The small numbers
+show your order. Click a numbered tile to remove it, then select it again.
+Short answer: Enter only the requested value. Keep dashes and letter case
+when copying switches such as -sT. For a port number, omit /tcp or /udp
+unless the question asks for the transport too.
+
+YOUR FIELD ROUTE
+01 Meet the ridge: Match the work order to the host register.
+02 Address the right port: Read sender and destination separately.
+03 Build a scan ticket: Match a switch to its job before arranging it.
+04 Is anybody there?: Compare host discovery with a particular service reply.
+05 Watch TCP connect: Follow the opening three messages in both directions.
+06 Read a partial handshake: Find what the scanner sent after the server reply.
+07 Three doors, three results: Read each state beside the observed response.
+08 Listen to UDP: Look for a service reply, an error or unanswered probes.
+09 Name the service: Compare the default port label with independent evidence.
+10 Compare two viewpoints: Check the observer on each report.
+11 Keep a useful record: Match host, port and observer before comparing times.
+12 Read a script result: Identify which exact page the title came from.
+13 When a result is uncertain: Read the vertical bar as “or”.
+14 The missing forecast: Match an accepted connection to a page-level error.
+   File the ticket and write a plain-language handover for the bulletin owner.
+   Include what happened, which page, where you saw it and a next check.
+   Your instructor reviews the meaning of this written note.
+
+FINISH AND RETURN
+After the last ticket, select Issue certificate. Enter your name and download
+the certificate image. Download field report saves all of your ticket
+outputs and your final written handover in a text file. Progress and draft
+answers save in this browser profile when storage is available. Dispatch
+board opens completed work for review. Resume opens the first unfinished
+exercise. Keep the same browser profile and site address between visits.
